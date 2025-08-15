@@ -14,12 +14,13 @@ setup(
     install_requires=['setuptools'],
     zip_safe=True,
     maintainer='suhong',
-    maintainer_email='suhong@todo.todo',
+    maintainer_email='suhong@example.com',
     description='TODO: Package description',
     license='TODO: License declaration',
     tests_require=['pytest'],
     entry_points={
         'console_scripts': [
+            'activity_node = assignment_package.activity_node:main'
         ],
     },
 )

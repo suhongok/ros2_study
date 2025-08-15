@@ -1,0 +1,8 @@
+import rclpy as rp
+import rclpy.node import Node
+from turtlesim.msg import Pose
+
+class CmdAndPose(Node):
+
+	def __init__(self):
+		super(

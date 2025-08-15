@@ -1,0 +1,45 @@
+# ROS2 워크스페이스 관련
+build/
+install/
+log/
+*.db
+*.db-*
+
+# Python 관련
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.env
+.venv
+
+# 시스템 파일
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDE 관련
+.vscode/
+.cursor-server/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# 로그 파일
+*.log
+*.out
+
+# 임시 파일
+*.tmp
+*.temp
+.cache/
+
+# ROS2 메시지 생성 파일
+*.msg
+*.srv
+*.action

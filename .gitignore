@@ -1,0 +1,60 @@
+# ROS2 관련
+.ros/
+build/
+install/
+log/
+*.db
+*.db-*
+
+# Python 관련
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.env
+.venv
+
+# 시스템 파일
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDE 관련
+.vscode/
+.cursor-server/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# 로그 파일
+*.log
+*.out
+
+# 임시 파일
+*.tmp
+*.temp
+.cache/
+
+# 개인 설정 파일
+.bash_history
+.bash_logout
+.profile
+.Xauthority
+.ICEauthority
+.xsession-errors
+
+# 기타
+*.deb
+Documents/
+Downloads/
+Music/
+Pictures/
+Public/
+Videos/
+Desktop/
+Templates/
